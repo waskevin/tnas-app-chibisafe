@@ -1,0 +1,9 @@
+services:
+  chibisafe:
+    image: 
+chibisafe/chibisafe
+:
+v6.7.0
+    restart: unless-stopped
+    environment:
+      TZ: Asia/Shanghai
