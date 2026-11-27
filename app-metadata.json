@@ -1,8 +1,8 @@
 {
   "name": "Chibisafe",
   "source": "https://chibisafe.app",
-  "docker_image": "chibisafe/chibisafe:v6.7.0",
-  "version": "v6.7.0",
+  "docker_image": "chibisafe/chibisafe:dev",
+  "version": "dev",
   "repository": "https://github.com/waskevin/tnas-app-chibisafe",
   "architectures": [
     "linux/amd64",
