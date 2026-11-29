@@ -1,13 +1,13 @@
 {
   "name": "Chibisafe",
   "source": "https://chibisafe.app",
-  "docker_image": "chibisafe/chibisafe:dev",
-  "version": "dev",
+  "docker_image": "chibisafe/chibisafe:latest",
+  "version": "latest",
   "repository": "https://github.com/waskevin/tnas-app-chibisafe",
   "architectures": [
     "linux/amd64",
     "linux/arm64"
   ],
-  "description": "Chibisafe container application prepared for TerraMaster TOS",
+  "description": "Chibisafe self-hosted file vault with a web UI, upload API, Caddy gateway, and persistent database, uploads, and logs",
   "submission_status": "not_submitted"
 }

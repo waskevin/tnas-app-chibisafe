@@ -1,0 +1,19 @@
+{
+  servers {
+    trusted_proxies static private_ranges
+    client_ip_headers X-Forwarded-For X-Real-IP
+  }
+}
+{$BASE_URL} {
+  route {
+    file_server * {
+      root /app/uploads
+      pass_thru
+    }
+    @api path /api/*
+    reverse_proxy @api http://chibisafe_server:8000
+    @docs path /docs*
+    reverse_proxy @docs http://chibisafe_server:8000
+    reverse_proxy http://chibisafe:8001
+  }
+}
